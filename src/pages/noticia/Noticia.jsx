@@ -2,18 +2,12 @@ import { useParams } from "react-router-dom"
 import NavBar from "@components/navbar/NavBar.jsx"
 import Contacto from "@components/footer/Footer.jsx"
 import news from "@noticias/News.jsx"
-import { useEffect, useState } from "react"
 import Carrusel from "@components/carrusel/Carrusel.jsx"
 import "./Noticia.css"
 
 const Noticia = () => {
     const {id} = useParams()
-    const [noticia, setNoticia] = useState(null)
-
-    useEffect(() => {
-        const noticiaFound = news.find(not => not.id == id)
-        setNoticia(noticiaFound)
-    }, [id])
+    const noticia = news.find(not => not.id === Number(id));
 
     // Verificación de que la noticia está cargada
     if (!noticia) {

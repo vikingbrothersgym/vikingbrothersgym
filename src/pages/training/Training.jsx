@@ -3,25 +3,12 @@ import "./Training.css";
 import NavBar from "../../components/navbar/NavBar";
 import Breadcrumbs from "../../components/common/breadcrumbs/Breadcrumbs";
 
-import {
-    LuSun,
-    LuSwords,
-    LuShield,
-    LuDrum,
-    LuFlame,
-    LuMoon,
-    LuCircleCheck,
-} from "react-icons/lu";
-
-import warrior from "@assets/blog/blog_hero.webp";
 import BlogHero from "../../components/blog/blog_hero/BlogHero";
 import { category } from "../../constants/news/news";
 import { Link, useParams } from "react-router-dom";
-import { useEffect, useState } from "react";
 import news from "../../Noticias/News";
 import Footer from "../../components/footer/Footer";
 import TrainingMuscleGroup from "../../components/blog/training/training_muscle_group/TrainingMuscleGroup";
-import constants from "../../constants/Constants";
 
 const rules = [
     "Proteína en cada comida",
@@ -35,12 +22,7 @@ const rules = [
 export default function Training() {
     const { id } = useParams();
 
-    const [newArticle, setNewArticle] = useState(null)
-
-    useEffect(() => {
-        const newFound = news.find(newItem => newItem.id == id);
-        setNewArticle(newFound);
-    }, [id])
+    const newArticle = news.find(newItem => newItem.id == Number(id));
 
     if (!newArticle) {
         return (
