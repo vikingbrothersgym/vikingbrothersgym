@@ -7,7 +7,6 @@ import Video from "@components/video/Video";
 import Ubicacion from "@components/ubicacion/Ubicacion";
 import Servicios from "@components/servicios/Servicios";
 import UltimasNoticias from "@components/noticias/UltimasNoticias";
-import Competidores from "@components/competidores/Competidores";
 import Profesores from "@components/profesores/Profesores";
 import TextSlider from "@components/poemas/TextSlider";
 import PromoJefes from "@components/promo-jefes/PromoJefes";
@@ -98,8 +97,6 @@ const Home = () => {
                 </div>
                 {/* <hr className="mt-0"/> */}
                 <UltimasNoticias/>
-                <hr/>
-                <Competidores/>
                 
                 <Footer/>
             </div>

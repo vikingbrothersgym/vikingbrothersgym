@@ -14,6 +14,7 @@ import Taekwondo from "../../components/informacion/taekwondo/Taekwondo"
 import NutritionInfo from "../../components/informacion/nutrition/NutritionInfo"
 import PsychologyInfo from "../../components/informacion/psychology/PsychologyInfo"
 import Services from "../../components/informacion/services/Services"
+import Competitors from "../../components/informacion/competitors/Competitors"
 
 const Informacion = () => {
 
@@ -28,6 +29,8 @@ const Informacion = () => {
                 <Fees/>
                 
                 <Services />
+
+                <Competitors />
             </div>
             <Footer/>
         </div>
