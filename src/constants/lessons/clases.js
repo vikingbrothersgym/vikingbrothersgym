@@ -34,8 +34,12 @@ export const clases = {
     },
     [enum_clases.MODELAJE]: {
         name: "Modelaje",
-        info: [""],
-        url: "",
+        info: [
+            "¡Libera tu energía, disfruta de la música y ponte en movimiento! 🎶🔥",
+            "En nuestras clases de Modelaje combinarás baile, ritmo y ejercicio en sesiones llenas de diversión y buen ambiente. A través de coreografías dinámicas al estilo Zumba, mejorarás tu coordinación, quemarás calorías y trabajarás tu resistencia mientras te olvidas de la rutina.",
+            "¡No necesitas experiencia previa ni saber bailar! Solo ven con ganas de pasarlo bien, disfrutar y darlo todo. ¡El ritmo lo pones tú!"
+        ],
+        url: "https://youtu.be/jtOImd4nvJs?si=U2qqNaKi9k7U3yPq",
         color: "#0A3F2C"
     },
     [enum_clases.ESPALDA_SANA]: {
