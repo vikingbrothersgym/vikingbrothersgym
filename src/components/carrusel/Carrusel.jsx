@@ -205,36 +205,6 @@ const Carrusel = ({ images = [] }) => {
 
                         {/* Controles móviles */}
 
-                        <Button
-                            onClick={previous}
-                            aria-label="Fotografía anterior"
-                            className="
-                                !p-0
-                                absolute left-3 top-1/2
-                                flex h-9 w-9 -translate-y-1/2
-                                items-center justify-center
-                                rounded-full
-                                text-xl backdrop-blur-md
-                                sm:hidden
-                            "
-                        >
-                            <TiChevronLeft size={15} />
-                        </Button>
-
-                        <Button
-                            onClick={next}
-                            aria-label="Fotografía siguiente"
-                            className="
-                                absolute right-3 top-1/2
-                                flex h-9 w-9 -translate-y-1/2
-                                items-center justify-center
-                                rounded-full
-                                text-xl backdrop-blur-md
-                                sm:hidden
-                            "
-                        >
-                            <TiChevronRight size={15} />
-                        </Button>
 
                     </div>
 
@@ -294,7 +264,7 @@ const Carrusel = ({ images = [] }) => {
                                 transition-all
                             "
                         >
-                            ←
+                            <TiChevronLeft size={15} />
                         </Button>
 
                         <Button
@@ -306,7 +276,7 @@ const Carrusel = ({ images = [] }) => {
                                 transition-all
                             "
                         >
-                            →
+                            <TiChevronRight size={15} />
                         </Button>
 
                     </div>

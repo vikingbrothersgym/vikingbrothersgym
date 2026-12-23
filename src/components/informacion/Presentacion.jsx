@@ -8,7 +8,7 @@ const Presentacion = () => {
             <p className="presentacion">  
                 ¡Bienvenid@ a The Viking Brothers Gym!<br/> <br/>
                 En este templo 
-                <span className="font-semibold text-third"> no importa tu edad, tu sexo, tu aspecto físico ni tu condición.</span>
+                <span className="font-semibold text-third"> no importa tu edad, tu sexo, tu aspecto físico ni tu condición</span>.
                 <br/><br/>
                 No importa cuánto peso levantes ni cuánta experiencia 
                 tengas.<br/> <br/>
